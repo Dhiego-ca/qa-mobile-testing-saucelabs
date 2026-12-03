@@ -24,14 +24,28 @@
 
 ### CT002 — Detalhes do produto
 
-| Campo | Resultado |
+| Campo | Descrição |
 |---|---|
-| Objetivo | Verificar os detalhes de um produto |
-| Pré-condição | Aplicativo aberto |
-| Passos | Selecionar o primeiro produto |
-| Resultado esperado | Exibir imagem, nome, preço e descrição |
-| Resultado obtido | Imagem exibida corretamente, Sauce Labs Backpack, $29.99, Descrição descrita corretamente |
-| Status | APROVADO |
+| Objetivo | Validar as informações do produto |
+| Pré-condição | Aplicativo aberto no catálogo |
+| Passos | Selecionar Sauce Labs Backpack |
+
+**Resultado esperado:**
+- Nome correto do produto.
+- Preço correspondente ao catálogo.
+- Imagem carregada corretamente.
+- Descrição disponível.
+
+**Resultado obtido:**
+
+| Elemento | Resultado |
+|---|---|
+| Nome | Sauce Labs Backpack |
+| Preço | US$ 29,99 |
+| Imagem | Exibida corretamente |
+| Descrição | Exibida corretamente |
+
+**Status:** APROVADO
 
 ## 3. Legenda de status
 
