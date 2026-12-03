@@ -30,8 +30,8 @@
 | Pré-condição | Aplicativo aberto |
 | Passos | Selecionar o primeiro produto |
 | Resultado esperado | Exibir imagem, nome, preço e descrição |
-| Resultado obtido | Pendente de execução |
-| Status | NÃO EXECUTADO |
+| Resultado obtido | Exibição de imagem, nome, preço e descrição |
+| Status | APROVADO |
 
 ## 3. Legenda de status
 
