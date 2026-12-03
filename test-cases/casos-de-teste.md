@@ -30,7 +30,7 @@
 | Pré-condição | Aplicativo aberto |
 | Passos | Selecionar o primeiro produto |
 | Resultado esperado | Exibir imagem, nome, preço e descrição |
-| Resultado obtido | Exibição de imagem, nome, preço e descrição |
+| Resultado obtido | Imagem exibida corretamente, Sauce Labs Backpack, $29.99, Descrição descrita corretamente |
 | Status | APROVADO |
 
 ## 3. Legenda de status
