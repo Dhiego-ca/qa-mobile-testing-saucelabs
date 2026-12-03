@@ -11,7 +11,7 @@
 
 ## 2. Registro dos testes
 
-### EXP001 — Inicialização do aplicativo
+### CT001 — Inicialização do aplicativo
 
 | Campo | Resultado |
 |---|---|
@@ -22,7 +22,7 @@
 | Resultado obtido | Catálogo exibido |
 | Status | APROVADO |
 
-### EXP002 — Detalhes do produto
+### CT002 — Detalhes do produto
 
 | Campo | Resultado |
 |---|---|
