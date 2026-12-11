@@ -28,7 +28,7 @@
 |---|---|
 | Objetivo | Validar as informações do produto |
 | Pré-condição | Aplicativo aberto no catálogo |
-| Passos | Selecionar Sauce Labs Backpack |
+| Passos | Selecionar Mochila Sauce Labs Backpack |
 
 **Resultado esperado:**
 - Nome correto do produto.
@@ -47,6 +47,8 @@
 
 **Status:** APROVADO
 
+
+### CT003
 ## 3. Legenda de status
 
 - APROVADO: comportamento esperado.
